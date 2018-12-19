@@ -10,5 +10,14 @@ Woensdag 12-12-2018 hebben we de rest van de assets ontworpen en hebben we het s
 
 Donderdag 13-12-2018 hebben we het startscherm werkend gemaakt. Ook zijn we bezig gegaan met het levelscreen. Door op start te klikken kom je op het levelscreen. In het levelscreen hebben we er voor gezorgd dat de bal kan bewegen en een collision detection heeft met de player. Verder kan de player en de bal niet uit het spel en wanneer de de bal aan de onderkant uit het spel gaat, wordt deze opnieuw in het spel gebracht en verliest men een leven.
 
-Vrijdag 14-12-2018 hebben we collision detecting met de blokken geïmplementeerd. Wanneer de bal deze raakt verdwijnt deze.
+Vrijdag 14-12-2018 hebben we collision detecting met de blokken geïmplementeerd. Wanneer de bal deze raakt verdwijnt deze. 
+
+## Sprint 2
+Maandag 17-12-2018 hebben we een planning gemaakt en userstories gemaakt. Ook hebben we toen nagedacht over het gesprek met de kinderen van de basisschool waar we de op dinsdag naar toe gaan.
+
+Dinsdag 18-12-2018 hebben we het UML-diagram bijgewerkt. Ook hebben we in de game kleine dingen aangepast en gefixed zodat we dat kunnen laten zien 's middags op de basisschool. Op de basisschool hebben we meer userstories en feedback verzameld.
+
+Woensdag 19-12-2018
+
+
 
