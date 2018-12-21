@@ -17,7 +17,11 @@ Maandag 17-12-2018 hebben we een planning gemaakt en userstories gemaakt. Ook he
 
 Dinsdag 18-12-2018 hebben we het UML-diagram bijgewerkt. Ook hebben we in de game kleine dingen aangepast en gefixed zodat we dat kunnen laten zien 's middags op de basisschool. Op de basisschool hebben we meer userstories en feedback verzameld.
 
-Woensdag 19-12-2018
+Woensdag 19-12-2018 zijn we gaan kijken naar de feedback van de leerlingen. We hadden maar kort de tijd voor het project, omdat we ook nog een bedrijvensafari hadden. We hebben een korte planning gemaakt met alles van de feedback wat belangrijks was er in.
+
+Donderdag 20-12-2018 hebben we de vragen gemaakt en gezorgd dat je een random vraag krijgt en dat je een antwoord kan kiezen m.b.v. de toetsen 1,2 en 3. Bij elke vraag zie je een afbeelding die met de vraag te maken heeft. Ook hebben we een countdown gemaakt, zodat de game niet direct begint. 
+
+Vrijdag 21-12-2018 hebben we nog de code gerefactored. We hebben de wiki bijgewerkt en teruggekeken op de afgelopen week.
 
 
 
