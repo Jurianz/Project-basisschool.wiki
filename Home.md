@@ -23,5 +23,9 @@ Donderdag 20-12-2018 hebben we de vragen gemaakt en gezorgd dat je een random vr
 
 Vrijdag 21-12-2018 hebben we nog de code gerefactored. We hebben de wiki bijgewerkt en teruggekeken op de afgelopen week.
 
+## Sprint 3
+maandag 8-1-2019 zijn we weer begonnen na een heerlijke vakantie. We hebben gekeken wat er nog moest gebeuren voor 10-1-2019, want dan moeten we het product aan de klant opleveren. We hebben een korte planning gemaakt voor deze week wat er nog moest gebeuren. Verder hebben we gewerkt aan een bug waar we niks van snappen. De oorzaak van de bug is uiteindelijk duidelijk geworden, zodat we de bug op kunnen lossen.
+
+dinsdag 9-1-2019...
 
 
